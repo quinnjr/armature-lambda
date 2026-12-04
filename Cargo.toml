@@ -1,8 +1,8 @@
 [package]
 name = "armature-lambda"
-version = "0.7.0"
+version = "0.8.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-lambda"
@@ -12,15 +12,10 @@ keywords = ["lambda", "serverless", "aws", "armature", "api-gateway"]
 categories = ["web-programming", "asynchronous"]
 
 [dependencies]
-# Armature core
-armature-core = { version = "0.12" }
 
 # AWS Lambda runtime
 lambda_http = "1.3"
 lambda_runtime = "1.4"
-
-# AWS SDK (optional, for AWS service access)
-armature-aws = { version = "0.2", optional = true }
 
 # Async runtime
 tokio = { version = "1.53", features = ["macros", "rt-multi-thread"] }
@@ -47,5 +42,4 @@ tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "sync", "ti
 
 [features]
 default = []
-aws-services = ["armature-aws"]
 
