@@ -9,6 +9,15 @@ Earlier changes are recorded in the workspace [`CHANGELOG.md`](../CHANGELOG.md).
 
 ## [Unreleased]
 
+### Changed
+
+- Raised the MSRV to Rust 1.100 (`rust-version = "1.100"`); the CI MSRV job now checks on 1.100.0.
+
+### Removed
+
+- Dropped unused dependencies: `armature-aws`, `armature-core`.
+- **Breaking:** removed the no-op feature `aws-services`.
+
 ## [0.7.0] - 2026-10-29
 
 ### Changed
